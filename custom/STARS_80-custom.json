@@ -88,11 +88,15 @@
     ],
     "matrix": { "rows": 6, "cols": 17 },
     "customKeycodes":[
-        {"name":"BT_HOST1","title":"BT_HOST1","shortName":"BT_HOST1"},
-        {"name":"BT_HOST2","title":"BT_HOST2","shortName":"BT_HOST2"},
-        {"name":"BT_HOST3","title":"BT_HOST3","shortName":"BT_HOST3"},
-        {"name":"BT_2_4G","title": "BT_2_4G","shortName":"BT_2_4G"},
-        {"name":"BT_USB","title":  "BT_USB","shortName":"BT_USB"}
+        {"name":"CON_BT1","title":"CON BT1","shortName":"CON_BT1"},
+        {"name":"CON_BT2","title":"CON BT2","shortName":"CON_BT2"},
+        {"name":"CON_BT3","title":"CON BT3","shortName":"CON_BT3"},
+        {"name":"CON_2_4G","title":"CON 2.4G","shortName":"CON_2_4G"},
+        {"name":"CON_USB","title":"CON USB","shortName":"CON_USB"},
+        {"name":"C_RGB_TG","title":"Corner RGB TOGGLE","shortName":"C_RGB_TG"},
+        {"name":"CON_TG","title":"CON TOGGLE","shortName":"CON_TG"},
+        {"name":"BAT_DSP","title":"BATTERY DISPLAY","shortName":"BAT_DSP"},
+        {"name":"WASD_NAV","title":"WASD <-> arrow keys","shortName":"WASD_NAV"}
       ],
     "layouts": {
         "presets": {"Default": [0,0]},

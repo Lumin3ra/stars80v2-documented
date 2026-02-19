@@ -3,6 +3,21 @@ the stars80 V2 keyboard isnt documented, this is my attempt at a sort of documen
 - - -
 ## custom keys (custom via)
 
+| name     | QMK keycode | function                                    |
+| -------- | ----------- | ------------------------------------------- |
+| CON_BT1  | CUSTOM(0)   | set connection: bluetooth 1                 |
+| CON_BT2  | CUSTOM(1)   | set connection: bluetooth 2                 |
+| CON_BT3  | CUSTOM(2)   | set connection: bluetooth 3                 |
+| CON_2_4G | CUSTOM(3)   | set connection: 2.4G receiver               |
+| CON_USB  | CUSTOM(4)   | set connection: wired USB                   |
+| C_RGB_TG | CUSTOM(5)   | corner leds toggle                          |
+| CON_TG   | CUSTOM(6)   | toggle between wired and last BT connection |
+| BAT_DSP  | CUSTOM(7)   | battery display                             |
+| WASD_NAV | CUSTOM(8)   | WASD - arrow keys swap                      |
+| /        | CUSTOM(9)   | unknown                                     |
+| /        | CUSTOM(10)  | unknown                                     |
+| /        | CUSTOM(11)  | unknown                                     |
+
 ## custom keys (factory via)
 
 | name     | QMK keycode | function                                    |
